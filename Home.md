@@ -4,11 +4,11 @@ Welcome to the ISoftware_2 wiki!
 
 Grupo 9 integrantes: 
 
-Todino Franco email: franco.matteuci@gmail.com, 
+Todino Franco, email: franco.matteuci@gmail.com .
 
-Fernandez Francisco email: 18franciscofernandez@gmail.com, 
+Fernandez Francisco, email: 18franciscofernandez@gmail.com .
 
-Osornio Facundo López email: lopezosorniofacundo@gmail.com.
+Osornio Facundo López, email: lopezosorniofacundo@gmail.com .
 
 ------------------------------------------------------------------------------------------
 
