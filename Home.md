@@ -6,9 +6,9 @@ Grupo 9 integrantes:
 
 Todino Franco, email: franco.matteuci@gmail.com .
 
-Fernandez Francisco, email: 18franciscofernandez@gmail.com .
+Fernández Francisco, email: 18franciscofernandez@gmail.com .
 
-Osornio Facundo López, email: lopezosorniofacundo@gmail.com .
+López Osornio Facundo, email: lopezosorniofacundo@gmail.com .
 
 ------------------------------------------------------------------------------------------
 
