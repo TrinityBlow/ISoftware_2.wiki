@@ -25,3 +25,8 @@ https://github.com/TrinityBlow/ISoftware_2/tree/master/Entrega_1
 
 Directorio de la entrega 2:
 https://github.com/TrinityBlow/ISoftware_2/tree/master/Entrega_2
+
+--------------------------------------------------------------------------------------------
+
+Directorio de la entrega 3:
+https://github.com/TrinityBlow/ISoftware_2/tree/master/Entrega_3
